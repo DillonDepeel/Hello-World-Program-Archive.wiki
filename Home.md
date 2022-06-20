@@ -14,9 +14,6 @@ a 'hell';
 b 'o, w';
 c 'orld';
 `
-Completed Hello world languages:
-Yet to be done:
-2 dimensional array,
 
 Support The Hello World Project!
 feel free to email me at dillondepeel@hotmail.com and help us give The Hello World Program the recognition it deserves! Contribute to the Hello World Project on github.
