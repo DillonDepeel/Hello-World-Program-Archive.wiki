@@ -7,12 +7,18 @@ The first Hello World:
 The first known instance of the usage of the words “hello” and “world” together in computer literature occurred in Brian Kernighan’s 1972 Tutorial Introduction to the Language B, with the following code:
 
 `main( ) {
-  extrn a, b, c;
-  putchar(a); putchar(b); putchar(c); putchar('!*n');
+  
+extrn a, b, c;
+  
+putchar(a); putchar(b); putchar(c); putchar('!*n');
 }
+
 a 'hell';
+
 b 'o, w';
+
 c 'orld';
+
 `
 
 Support The Hello World Project!
