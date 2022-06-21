@@ -1,4 +1,3 @@
-Welcome To the Hello World Project
 On the Hello world Project, Where Our goal is to make a hello world program in every single listed language available on github! The repository consiats of both hello world programs already on Github, official hello world programs (for microsoft) and programs I have Programmed myself!
 
 The Hello World Project is in recognition to the program that has sparked the intrest in millions of fellow programmers just like me. The “Hello World” program is universally recognized and can be written in nearly every programming language!
